@@ -34,6 +34,31 @@
   --radius: 14px;
 }
 
+/* темна тема: перемикається класом dark-theme на <body> (JavaScript) */
+body.dark-theme {
+  --bg: #1f1812;
+  --surface: #2b2119;
+  --surface-2: #3a2d22;
+  --text: #f1e6d8;
+  --muted: #c9b8a5;
+  --heading: #e8c08c;
+  --btn-bg: #d9a066;
+  --btn-bg-hover: #e8b57f;
+  --btn-text: #1f1812;
+  --link: #e0a96d;
+  --link-hover: #f2c791;
+  --accent: #d9a066;
+  --border: #4a3b2e;
+  --error: #ff8a80;
+  --error-bg: #3b1f1c;
+  --success: #81c784;
+  --success-bg: #1f3322;
+  --header-bg: #261d16;
+  --footer-bg: #150f0b;
+  --footer-text: #e9dcc9;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
 *,
 *::before,
 *::after {

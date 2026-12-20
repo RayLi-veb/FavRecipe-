@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Плов з м'ясом — FavRecipe</title>
+  <title data-i18n="title.plov">Плов з м'ясом — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -15,97 +15,110 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню" data-i18n-aria="menu.toggle">
       <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
-      <nav class="main-nav" aria-label="Головне меню">
+      <nav class="main-nav" aria-label="Головне меню" data-i18n-aria="menu.label">
         <ul>
-          <li><a href="index.html">Головна</a></li>
-          <li><a href="recipes.html">Рецепти</a></li>
-          <li><a href="about.html">Про нас</a></li>
-          <li><a href="contacts.html">Контакти</a></li>
-          <li><a href="register.html">Реєстрація</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
+          <li><a href="recipes.html" data-i18n="nav.recipes">Рецепти</a></li>
+          <li><a href="favorites.html" data-i18n="nav.favorites">Обране</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="contacts.html" data-i18n="nav.contacts">Контакти</a></li>
+          <li><a href="register.html" data-i18n="nav.register">Реєстрація</a></li>
         </ul>
       </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" id="theme-btn" class="btn btn-small btn-outline" data-i18n="theme.btn">Змінити тему</button>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Навігаційний ланцюжок">
+    <nav class="breadcrumbs" aria-label="Навігаційний ланцюжок" data-i18n-aria="bc.label">
       <ol>
-        <li><a href="index.html">Головна</a></li>
-        <li><a href="recipes.html">Рецепти</a></li>
-        <li aria-current="page">Плов з м'ясом</li>
+        <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
+        <li><a href="recipes.html" data-i18n="nav.recipes">Рецепти</a></li>
+        <li aria-current="page" data-i18n="recipe.plov.title">Плов з м'ясом</li>
       </ol>
     </nav>
     <article class="recipe">
-      <h1>Плов з м'ясом</h1>
-      <p class="lead">Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
+      <h1 data-i18n="recipe.plov.title">Плов з м'ясом</h1>
+      <p class="lead" data-i18n="recipe.plov.desc">Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
       <div class="recipe-top">
-        <img class="recipe-img" src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" width="800" height="600">
+        <img class="recipe-img" src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" data-i18n-alt="recipe.plov.alt" width="800" height="600">
         <aside class="card recipe-info">
-          <h2>Коротко</h2>
+          <h2 data-i18n="r.info.h">Коротко</h2>
           <ul>
-        <li>Категорія: Основні страви</li>
-        <li>Час: 2 год</li>
-        <li>Порції: 5</li>
-        <li>Складність: середня</li>
+        <li data-i18n="r.cat.mains">Категорія: Основні страви</li>
+        <li data-i18n="r.time.plov">Час: 2 год</li>
+        <li data-i18n="r.serv.plov">Порції: 5</li>
+        <li data-i18n="r.lvl.plov">Складність: середня</li>
           </ul>
+          <button type="button" class="btn btn-small fav-btn" data-id="plov">♡ В обране</button>
         </aside>
       </div>
       <section>
-        <h2>Інгредієнти</h2>
+        <h2 data-i18n="r.ing.h">Інгредієнти</h2>
         <ul class="ingredients">
-          <li>Довгозерний пропарений рис — 500 г</li>
-          <li>Свинина або яловичина — 500 г</li>
-          <li>Морква — 500 г</li>
-          <li>Цибуля ріпчаста — 2 великі</li>
-          <li>Часник — 1 головка</li>
-          <li>Олія — 150 мл</li>
-          <li>Зіра та барбарис — по 1 ст. л.</li>
-          <li>Сіль, чорний перець — за смаком</li>
-          <li>Окріп — близько 800 мл</li>
+          <li data-i18n="plov.i1">Довгозерний пропарений рис — 500 г</li>
+          <li data-i18n="plov.i2">Свинина або яловичина — 500 г</li>
+          <li data-i18n="plov.i3">Морква — 500 г</li>
+          <li data-i18n="plov.i4">Цибуля ріпчаста — 2 великі</li>
+          <li data-i18n="plov.i5">Часник — 1 головка</li>
+          <li data-i18n="plov.i6">Олія — 150 мл</li>
+          <li data-i18n="plov.i7">Зіра та барбарис — по 1 ст. л.</li>
+          <li data-i18n="plov.i8">Сіль, чорний перець — за смаком</li>
+          <li data-i18n="plov.i9">Окріп — близько 800 мл</li>
         </ul>
       </section>
       <section>
-        <h2>Приготування</h2>
+        <h2 data-i18n="r.steps.h">Приготування</h2>
         <ol class="steps">
-          <li>Рис кілька разів промийте й залиште в теплій підсоленій воді на 30 хвилин.</li>
-          <li>М'ясо наріжте шматочками по 3–4 см, цибулю — півкільцями, моркву — соломкою.</li>
-          <li>У казані розігрійте олію та обсмажте м'ясо до золотистої скоринки (7–10 хвилин).</li>
-          <li>Додайте цибулю, через 5 хвилин — моркву, смажте ще 10 хвилин, додайте спеції й залийте окропом. Тушкуйте зирвак 30–40 хвилин.</li>
-          <li>Рівним шаром викладіть рис, залийте окропом так, щоб вода була на 1–1,5 см вище рису, і посоліть.</li>
-          <li>Коли вода википить, зберіть рис горбком, встроміть головку часнику, накрийте кришкою й томіть на малому вогні 20 хвилин.</li>
-          <li>Дайте плову настоятися 10 хвилин, обережно перемішайте та подавайте.</li>
+          <li data-i18n="plov.s1">Рис кілька разів промийте й залиште в теплій підсоленій воді на 30 хвилин.</li>
+          <li data-i18n="plov.s2">М'ясо наріжте шматочками по 3–4 см, цибулю — півкільцями, моркву — соломкою.</li>
+          <li data-i18n="plov.s3">У казані розігрійте олію та обсмажте м'ясо до золотистої скоринки (7–10 хвилин).</li>
+          <li data-i18n="plov.s4">Додайте цибулю, через 5 хвилин — моркву, смажте ще 10 хвилин, додайте спеції й залийте окропом. Тушкуйте зирвак 30–40 хвилин.</li>
+          <li data-i18n="plov.s5">Рівним шаром викладіть рис, залийте окропом так, щоб вода була на 1–1,5 см вище рису, і посоліть.</li>
+          <li data-i18n="plov.s6">Коли вода википить, зберіть рис горбком, встроміть головку часнику, накрийте кришкою й томіть на малому вогні 20 хвилин.</li>
+          <li data-i18n="plov.s7">Дайте плову настоятися 10 хвилин, обережно перемішайте та подавайте.</li>
         </ol>
-        <h3>Порада</h3>
-        <p>Не перемішуйте рис під час варіння — так плов буде розсипчастим, а зерна не злипнуться.</p>
+        <h3 data-i18n="r.tip.h">Порада</h3>
+        <p data-i18n="plov.tip">Не перемішуйте рис під час варіння — так плов буде розсипчастим, а зерна не злипнуться.</p>
       </section>
       <section>
-        <h2>Харчова цінність</h2>
+        <h2 data-i18n="r.nut.h">Харчова цінність</h2>
         <div class="table-wrap">
           <table>
-            <caption>Харчова цінність на 100 г (орієнтовно)</caption>
+            <caption data-i18n="nut.cap">Харчова цінність на 100 г (орієнтовно)</caption>
             <thead>
-              <tr><th scope="col">Показник</th><th scope="col">Значення</th></tr>
+              <tr><th scope="col" data-i18n="nut.col1">Показник</th><th scope="col" data-i18n="nut.col2">Значення</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Калорійність</th><td>200 ккал</td></tr>
-              <tr><th scope="row">Білки</th><td>7 г</td></tr>
-              <tr><th scope="row">Жири</th><td>9 г</td></tr>
-              <tr><th scope="row">Вуглеводи</th><td>22 г</td></tr>
+              <tr><th scope="row" data-i18n="nut.kcal">Калорійність</th><td data-i18n="nut.kcal.plov">200 ккал</td></tr>
+              <tr><th scope="row" data-i18n="nut.prot">Білки</th><td data-i18n="nut.prot.plov">7 г</td></tr>
+              <tr><th scope="row" data-i18n="nut.fat">Жири</th><td data-i18n="nut.fat.plov">9 г</td></tr>
+              <tr><th scope="row" data-i18n="nut.carb">Вуглеводи</th><td data-i18n="nut.carb.plov">22 г</td></tr>
             </tbody>
           </table>
         </div>
       </section>
-      <p><a href="recipes.html">← Назад до каталогу</a></p>
+      <p><a href="recipes.html" data-i18n="r.back">← Назад до каталогу</a></p>
     </article>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p data-i18n="footer.copy">© FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p><span data-i18n="footer.today">Сьогодні:</span> <span id="current-date"></span></p>
+      <p class="footer-hint" data-i18n="footer.hint">Підказка: клавіші ↑ та ↓ змінюють розмір шрифту.</p>
+      <p id="user-greeting" class="user-greeting"></p>
     </div>
   </footer>
-
+  <script src="./js/translations.js"></script>
+  <script src="./js/main.js"></script>
 </body>
 </html>

@@ -80,9 +80,10 @@ main {
   color: var(--heading);
 }
 
-.main-nav a:hover {
-  background: var(--accent);
-  color: #2b1a0e;
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
 }
 
 /* бургер-меню (працює без JavaScript: прихований checkbox + label) */
@@ -253,6 +254,17 @@ main {
 
   .main-nav a {
     border-radius: 10px;
+  }
+
+  .header-tools {
+    display: none;
+    flex-basis: 100%;
+    order: 5;
+    padding-bottom: 0.5rem;
+  }
+
+  .nav-toggle:checked ~ .header-tools {
+    display: flex;
   }
 
   .hero {

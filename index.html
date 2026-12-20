@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Головна — FavRecipe</title>
+  <title data-i18n="title.home">Головна — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -15,97 +15,115 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню" data-i18n-aria="menu.toggle">
       <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
-      <nav class="main-nav" aria-label="Головне меню">
+      <nav class="main-nav" aria-label="Головне меню" data-i18n-aria="menu.label">
         <ul>
-          <li><a href="index.html" aria-current="page">Головна</a></li>
-          <li><a href="recipes.html">Рецепти</a></li>
-          <li><a href="about.html">Про нас</a></li>
-          <li><a href="contacts.html">Контакти</a></li>
-          <li><a href="register.html">Реєстрація</a></li>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Головна</a></li>
+          <li><a href="recipes.html" data-i18n="nav.recipes">Рецепти</a></li>
+          <li><a href="favorites.html" data-i18n="nav.favorites">Обране</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="contacts.html" data-i18n="nav.contacts">Контакти</a></li>
+          <li><a href="register.html" data-i18n="nav.register">Реєстрація</a></li>
         </ul>
       </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" id="theme-btn" class="btn btn-small btn-outline" data-i18n="theme.btn">Змінити тему</button>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="hero-text">
-        <h1>Улюблені рецепти — завжди під рукою</h1>
-        <p class="lead">FavRecipe — сайт із простими та перевіреними рецептами української й домашньої кухні. Знаходьте, готуйте та зберігайте найкраще.</p>
+        <h1 data-i18n="home.h1">Улюблені рецепти — завжди під рукою</h1>
+        <p class="lead" data-i18n="home.lead">FavRecipe — сайт із простими та перевіреними рецептами української й домашньої кухні. Знаходьте, готуйте та зберігайте найкраще.</p>
         <p class="hero-actions">
-          <a class="btn" href="recipes.html">Переглянути рецепти</a>
-          <a class="btn btn-outline" href="register.html">Приєднатися</a>
+          <a class="btn" href="recipes.html" data-i18n="home.cta1">Переглянути рецепти</a>
+          <a class="btn btn-outline" href="register.html" data-i18n="home.cta2">Приєднатися</a>
         </p>
       </div>
-      <img class="hero-img" src="images/hero.webp" alt="Плов, борщ і манна каша на дерев'яному столі" width="1200" height="520">
+      <img class="hero-img" src="images/hero.webp" alt="Плов, борщ і манна каша на дерев'яному столі" data-i18n-alt="home.hero.alt" width="1200" height="520">
     </section>
 
     <section>
-      <h2>Популярні рецепти</h2>
+      <h2 data-i18n="home.popular">Популярні рецепти</h2>
       <div class="card-grid">
         <article class="card recipe-card" data-id="borshch" data-category="soups">
-          <img src="images/borshch.webp" alt="Тарілка червоного борщу зі сметаною та кропом" width="800" height="600" loading="lazy">
+          <img src="images/borshch.webp" alt="Тарілка червоного борщу зі сметаною та кропом" data-i18n-alt="recipe.borshch.alt" width="800" height="600" loading="lazy">
           <div class="card-body">
-            <h3><a href="recipe-borshch.html">Український борщ</a></h3>
-            <p class="meta">Перші страви · 2 год · 6 порцій</p>
-            <p>Класичний червоний борщ на наваристому м'ясному бульйоні зі сметаною та кропом.</p>
+            <h3><a href="recipe-borshch.html" data-i18n="recipe.borshch.title">Український борщ</a></h3>
+            <p class="meta" data-i18n="recipe.borshch.meta">Перші страви · 2 год · 6 порцій</p>
+            <p data-i18n="recipe.borshch.desc">Класичний червоний борщ на наваристому м'ясному бульйоні зі сметаною та кропом.</p>
+            <button type="button" class="btn btn-small fav-btn" data-id="borshch">♡ В обране</button>
           </div>
         </article>
         <article class="card recipe-card" data-id="plov" data-category="mains">
-          <img src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" width="800" height="600" loading="lazy">
+          <img src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" data-i18n-alt="recipe.plov.alt" width="800" height="600" loading="lazy">
           <div class="card-body">
-            <h3><a href="recipe-plov.html">Плов з м'ясом</a></h3>
-            <p class="meta">Основні страви · 2 год · 5 порцій</p>
-            <p>Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
+            <h3><a href="recipe-plov.html" data-i18n="recipe.plov.title">Плов з м'ясом</a></h3>
+            <p class="meta" data-i18n="recipe.plov.meta">Основні страви · 2 год · 5 порцій</p>
+            <p data-i18n="recipe.plov.desc">Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
+            <button type="button" class="btn btn-small fav-btn" data-id="plov">♡ В обране</button>
           </div>
         </article>
         <article class="card recipe-card" data-id="manna-kasha" data-category="breakfast">
-          <img src="images/manna-kasha.webp" alt="Манна каша з варенням, ягодами та шматочком масла" width="800" height="600" loading="lazy">
+          <img src="images/manna-kasha.webp" alt="Манна каша з варенням, ягодами та шматочком масла" data-i18n-alt="recipe.manna-kasha.alt" width="800" height="600" loading="lazy">
           <div class="card-body">
-            <h3><a href="recipe-manna-kasha.html">Манна каша</a></h3>
-            <p class="meta">Сніданки · 15 хв · 2 порції</p>
-            <p>Ніжна манна каша на молоці без грудочок — швидкий і смачний сніданок.</p>
+            <h3><a href="recipe-manna-kasha.html" data-i18n="recipe.manna-kasha.title">Манна каша</a></h3>
+            <p class="meta" data-i18n="recipe.manna-kasha.meta">Сніданки · 15 хв · 2 порції</p>
+            <p data-i18n="recipe.manna-kasha.desc">Ніжна манна каша на молоці без грудочок — швидкий і смачний сніданок.</p>
+            <button type="button" class="btn btn-small fav-btn" data-id="manna-kasha">♡ В обране</button>
           </div>
         </article>
       </div>
-      <p class="center"><a href="recipes.html">Усі рецепти →</a></p>
+      <p class="center"><a href="recipes.html" data-i18n="home.all">Усі рецепти →</a></p>
     </section>
 
     <section>
-      <h2>Чому FavRecipe?</h2>
+      <h2 data-i18n="home.why">Чому FavRecipe?</h2>
       <div class="card-grid features">
         <article class="card feature">
-          <h3>Простота</h3>
-          <p>Короткі списки інгредієнтів і покрокові інструкції без зайвих слів.</p>
+          <h3 data-i18n="home.f1.h">Простота</h3>
+          <p data-i18n="home.f1.p">Короткі списки інгредієнтів і покрокові інструкції без зайвих слів.</p>
         </article>
         <article class="card feature">
-          <h3>Обране</h3>
-          <p>Зберігайте улюблені рецепти — для цього навіть не потрібна реєстрація.</p>
+          <h3 data-i18n="home.f2.h">Обране</h3>
+          <p data-i18n="home.f2.p">Зберігайте улюблені рецепти — для цього навіть не потрібна реєстрація.</p>
         </article>
         <article class="card feature">
-          <h3>Дві мови</h3>
-          <p>Сайт доступний українською та англійською мовами.</p>
+          <h3 data-i18n="home.f3.h">Дві мови</h3>
+          <p data-i18n="home.f3.p">Сайт доступний українською та англійською мовами.</p>
         </article>
         <article class="card feature">
-          <h3>Світла й темна теми</h3>
-          <p>Обирайте зручне оформлення для денного та вечірнього читання.</p>
+          <h3 data-i18n="home.f4.h">Світла й темна теми</h3>
+          <p data-i18n="home.f4.p">Обирайте зручне оформлення для денного та вечірнього читання.</p>
         </article>
       </div>
     </section>
 
     <section>
-      <h2>Про проєкт</h2>
-      <p>FavRecipe створено як навчальний проєкт із веб-розробки. Ми починаємо з трьох класичних страв — борщу, плову та манної каші — і поступово додаватимемо нові рецепти, пошук за інгредієнтами, коментарі та можливість публікувати власні рецепти після реєстрації.</p>
+      <h2 data-i18n="home.about">Про проєкт</h2>
+      <button type="button" class="btn btn-outline toggle-btn" data-target="more-info" aria-expanded="false" aria-controls="more-info">Показати більше</button>
+      <div id="more-info" class="more-content" hidden>
+        <p data-i18n="home.more.p">FavRecipe створено як навчальний проєкт із веб-розробки. Ми починаємо з трьох класичних страв — борщу, плову та манної каші — і поступово додаватимемо нові рецепти, пошук за інгредієнтами, коментарі та можливість публікувати власні рецепти після реєстрації.</p>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p data-i18n="footer.copy">© FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p><span data-i18n="footer.today">Сьогодні:</span> <span id="current-date"></span></p>
+      <p class="footer-hint" data-i18n="footer.hint">Підказка: клавіші ↑ та ↓ змінюють розмір шрифту.</p>
+      <p id="user-greeting" class="user-greeting"></p>
     </div>
   </footer>
-
+  <script src="./js/translations.js"></script>
+  <script src="./js/main.js"></script>
 </body>
 </html>
