@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Головна — FavRecipe</title>
+  <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="40">
+        <span class="logo-text">FavRecipe</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="recipes.html">Рецепти</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="register.html">Реєстрація</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Улюблені рецепти — завжди під рукою</h1>
+        <p class="lead">FavRecipe — сайт із простими та перевіреними рецептами української й домашньої кухні. Знаходьте, готуйте та зберігайте найкраще.</p>
+        <p class="hero-actions">
+          <a class="btn" href="recipes.html">Переглянути рецепти</a>
+          <a class="btn btn-outline" href="register.html">Приєднатися</a>
+        </p>
+      </div>
+      <img class="hero-img" src="images/hero.webp" alt="Плов, борщ і манна каша на дерев'яному столі" width="1200" height="520">
+    </section>
+
+    <section>
+      <h2>Популярні рецепти</h2>
+      <div class="card-grid">
+        <article class="card recipe-card" data-id="borshch" data-category="soups">
+          <img src="images/borshch.webp" alt="Тарілка червоного борщу зі сметаною та кропом" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <h3><a href="recipe-borshch.html">Український борщ</a></h3>
+            <p class="meta">Перші страви · 2 год · 6 порцій</p>
+            <p>Класичний червоний борщ на наваристому м'ясному бульйоні зі сметаною та кропом.</p>
+          </div>
+        </article>
+        <article class="card recipe-card" data-id="plov" data-category="mains">
+          <img src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <h3><a href="recipe-plov.html">Плов з м'ясом</a></h3>
+            <p class="meta">Основні страви · 2 год · 5 порцій</p>
+            <p>Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
+          </div>
+        </article>
+        <article class="card recipe-card" data-id="manna-kasha" data-category="breakfast">
+          <img src="images/manna-kasha.webp" alt="Манна каша з варенням, ягодами та шматочком масла" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <h3><a href="recipe-manna-kasha.html">Манна каша</a></h3>
+            <p class="meta">Сніданки · 15 хв · 2 порції</p>
+            <p>Ніжна манна каша на молоці без грудочок — швидкий і смачний сніданок.</p>
+          </div>
+        </article>
+      </div>
+      <p class="center"><a href="recipes.html">Усі рецепти →</a></p>
+    </section>
+
+    <section>
+      <h2>Чому FavRecipe?</h2>
+      <div class="card-grid features">
+        <article class="card feature">
+          <h3>Простота</h3>
+          <p>Короткі списки інгредієнтів і покрокові інструкції без зайвих слів.</p>
+        </article>
+        <article class="card feature">
+          <h3>Обране</h3>
+          <p>Зберігайте улюблені рецепти — для цього навіть не потрібна реєстрація.</p>
+        </article>
+        <article class="card feature">
+          <h3>Дві мови</h3>
+          <p>Сайт доступний українською та англійською мовами.</p>
+        </article>
+        <article class="card feature">
+          <h3>Світла й темна теми</h3>
+          <p>Обирайте зручне оформлення для денного та вечірнього читання.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Про проєкт</h2>
+      <p>FavRecipe створено як навчальний проєкт із веб-розробки. Ми починаємо з трьох класичних страв — борщу, плову та манної каші — і поступово додаватимемо нові рецепти, пошук за інгредієнтами, коментарі та можливість публікувати власні рецепти після реєстрації.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

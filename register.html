@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Реєстрація — FavRecipe</title>
+  <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="40">
+        <span class="logo-text">FavRecipe</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="recipes.html">Рецепти</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="register.html" aria-current="page">Реєстрація</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1>Реєстрація</h1>
+    <p class="lead">Зареєстровані користувачі можуть додавати власні рецепти. Гості можуть переглядати рецепти й додавати їх в обране без реєстрації.</p>
+    <div class="narrow">
+      <form id="register-form" class="form js-form" action="register.html" method="post">
+        <div class="form-field">
+          <label for="name">Ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Як до вас звертатися" required minlength="3" maxlength="50" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="email">Електронна пошта</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required pattern=".+@.+\..+" autocomplete="email">
+        </div>
+        <div class="form-field">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" name="password" placeholder="Мінімум 6 символів" required minlength="6" maxlength="64" autocomplete="new-password">
+        </div>
+        <div class="form-field">
+          <label for="password2">Повторіть пароль</label>
+          <input type="password" id="password2" name="password2" placeholder="Ще раз той самий пароль" required minlength="6" maxlength="64" autocomplete="new-password">
+        </div>
+        <div class="form-field checkbox-field">
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">Я погоджуюсь із правилами сайту</label>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn">Зареєструватися</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

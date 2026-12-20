@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог рецептів — FavRecipe</title>
+  <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="40">
+        <span class="logo-text">FavRecipe</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="recipes.html" aria-current="page">Рецепти</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="register.html">Реєстрація</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1>Каталог рецептів</h1>
+    <p class="lead">Оберіть страву за назвою або категорією. Усі рецепти перевірені та описані покроково.</p>
+    <form id="search-form" class="form search-form" action="recipes.html" method="get">
+      <div class="form-field">
+        <label for="q">Пошук за назвою</label>
+        <input type="search" id="q" name="q" placeholder="Наприклад, борщ">
+      </div>
+      <div class="form-field">
+        <label for="category">Категорія</label>
+        <select id="category" name="category">
+          <option value="">Усі категорії</option>
+          <option value="soups">Перші страви</option>
+          <option value="mains">Основні страви</option>
+          <option value="breakfast">Сніданки</option>
+        </select>
+      </div>
+      <button type="submit" class="btn">Знайти</button>
+    </form>
+    <section>
+      <h2 class="visually-hidden">Усі рецепти</h2>
+      <div id="recipes-list" class="card-grid">
+        <article class="card recipe-card" data-id="borshch" data-category="soups">
+          <img src="images/borshch.webp" alt="Тарілка червоного борщу зі сметаною та кропом" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <h3><a href="recipe-borshch.html">Український борщ</a></h3>
+            <p class="meta">Перші страви · 2 год · 6 порцій</p>
+            <p>Класичний червоний борщ на наваристому м'ясному бульйоні зі сметаною та кропом.</p>
+          </div>
+        </article>
+        <article class="card recipe-card" data-id="plov" data-category="mains">
+          <img src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <h3><a href="recipe-plov.html">Плов з м'ясом</a></h3>
+            <p class="meta">Основні страви · 2 год · 5 порцій</p>
+            <p>Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
+          </div>
+        </article>
+        <article class="card recipe-card" data-id="manna-kasha" data-category="breakfast">
+          <img src="images/manna-kasha.webp" alt="Манна каша з варенням, ягодами та шматочком масла" width="800" height="600" loading="lazy">
+          <div class="card-body">
+            <h3><a href="recipe-manna-kasha.html">Манна каша</a></h3>
+            <p class="meta">Сніданки · 15 хв · 2 порції</p>
+            <p>Ніжна манна каша на молоці без грудочок — швидкий і смачний сніданок.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section>
+      <h2>Порівняння рецептів</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Страва</th><th scope="col">Категорія</th><th scope="col">Час</th><th scope="col">Порції</th><th scope="col">ккал / 100 г</th></tr>
+          </thead>
+          <tbody>
+          <tr><th scope="row">Український борщ</th><td>Перші страви</td><td>2 год</td><td>6</td><td>45</td></tr>
+          <tr><th scope="row">Плов з м'ясом</th><td>Основні страви</td><td>2 год</td><td>5</td><td>200</td></tr>
+          <tr><th scope="row">Манна каша</th><td>Сніданки</td><td>15 хв</td><td>2</td><td>98</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
