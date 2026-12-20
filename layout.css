@@ -1,0 +1,301 @@
+/* ==========================================================
+   layout.css — каркас сторінок: шапка, меню, сітки, підвал
+   Flexbox + CSS Grid + медіазапити
+   ========================================================== */
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+/* ---------- шапка (Flexbox) ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--header-bg);
+  border-bottom: 3px solid var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+
+.logo-text {
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.main-nav {
+  margin-left: auto;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav li {
+  margin: 0;
+}
+
+.main-nav a {
+  display: block;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.main-nav a[aria-current="page"] {
+  background: var(--surface-2);
+  color: var(--heading);
+}
+
+.main-nav a:hover {
+  background: var(--accent);
+  color: #2b1a0e;
+}
+
+/* бургер-меню (працює без JavaScript: прихований checkbox + label) */
+.nav-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 46px;
+  height: 46px;
+  padding: 0 10px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--heading);
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.nav-toggle:focus-visible + .burger {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.nav-toggle:checked + .burger span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.nav-toggle:checked + .burger span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle:checked + .burger span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ---------- головна: hero (Grid) ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* ---------- сітка карток (Grid) ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* чотири переваги в одному ряду на широких екранах */
+.card-grid.features {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+/* ---------- сторінка рецепта ---------- */
+.recipe-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.recipe-img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.ingredients {
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.ingredients li {
+  break-inside: avoid;
+}
+
+.steps li {
+  margin-bottom: 0.8rem;
+}
+
+/* ---------- двоколонкові сторінки (Grid) ---------- */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.narrow {
+  max-width: 560px;
+}
+
+/* ---------- підвал ---------- */
+.site-footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+
+.footer-inner {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.footer-inner p {
+  margin: 0 0 0.3rem;
+}
+
+/* ---------- адаптивність (медіазапити) ---------- */
+
+/* планшети та вужче: меню стає бургер-меню */
+@media (max-width: 900px) {
+  .logo {
+    flex: 1;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .main-nav {
+    display: none;
+    flex-basis: 100%;
+    order: 4;
+    margin-left: 0;
+  }
+
+  .nav-toggle:checked ~ .main-nav {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    padding-bottom: 0.5rem;
+  }
+
+  .main-nav a {
+    border-radius: 10px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* телефони */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  main {
+    padding-top: 1.25rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ingredients {
+    columns: 1;
+  }
+
+  .hero {
+    padding: 1rem;
+  }
+
+  .logo-text {
+    font-size: 1.45rem;
+  }
+}

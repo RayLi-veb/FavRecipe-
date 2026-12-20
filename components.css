@@ -1,0 +1,270 @@
+/* ==========================================================
+   components.css — кнопки, картки, форми, повідомлення
+   ========================================================== */
+
+/* ---------- кнопки ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.3rem;
+  border: 2px solid var(--btn-bg);
+  border-radius: 10px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background: var(--btn-bg-hover);
+  border-color: var(--btn-bg-hover);
+  color: var(--btn-text);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--heading);
+}
+
+.btn-outline:hover {
+  background: var(--surface-2);
+  border-color: var(--btn-bg);
+  color: var(--heading);
+}
+
+.btn-small {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+/* ---------- картки ---------- */
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+section.card,
+aside.card,
+.feature {
+  padding: 1.25rem 1.5rem;
+}
+
+.recipe-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-3px);
+}
+
+.recipe-card img {
+  width: 100%;
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.card-body h2,
+.card-body h3 {
+  margin-top: 0;
+}
+
+.card-body p:not(.meta) {
+  flex: 1;
+}
+
+.card-body .btn {
+  margin-top: 0.25rem;
+}
+
+.meta {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.feature h3 {
+  margin-top: 0;
+}
+
+.feature p:last-child {
+  margin-bottom: 0;
+}
+
+.recipe-info ul {
+  padding-left: 1.2rem;
+}
+
+.empty-note {
+  padding: 1.25rem 1.5rem;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- хлібні крихти ---------- */
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.breadcrumbs li {
+  margin: 0;
+}
+
+.breadcrumbs li + li::before {
+  content: "›";
+  margin-right: 0.4rem;
+  color: var(--muted);
+}
+
+/* ---------- таблиці на вузьких екранах ---------- */
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+/* ---------- форми ---------- */
+.form {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.form-field {
+  margin-bottom: 1.1rem;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="password"],
+.form input[type="search"],
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form textarea {
+  resize: vertical;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  border-color: var(--accent);
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.checkbox-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox-field input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--btn-bg);
+}
+
+.checkbox-field label {
+  margin: 0;
+  font-weight: 400;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.search-form .form-field {
+  margin-bottom: 0;
+}
+
+/* повідомлення про помилки: за замовчуванням приховані */
+.error-text {
+  display: none;
+  margin-top: 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--error);
+}
+
+/* ЛР3: стани полів за HTML5-валідацією (після того, як користувач щось ввів) */
+.form input:not([type="checkbox"]):not(:placeholder-shown):invalid,
+.form textarea:not(:placeholder-shown):invalid {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+.form input:not([type="checkbox"]):not(:placeholder-shown):valid,
+.form textarea:not(:placeholder-shown):valid {
+  border-color: var(--success);
+}
+
+.form input:not(:placeholder-shown):invalid ~ .error-text,
+.form textarea:not(:placeholder-shown):invalid ~ .error-text {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+}

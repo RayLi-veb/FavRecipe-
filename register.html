@@ -6,6 +6,7 @@
   <title>Реєстрація — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
@@ -14,6 +15,8 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню">
+      <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
       <nav class="main-nav" aria-label="Головне меню">
         <ul>
           <li><a href="index.html">Головна</a></li>
@@ -34,18 +37,22 @@
         <div class="form-field">
           <label for="name">Ім'я</label>
           <input type="text" id="name" name="name" placeholder="Як до вас звертатися" required minlength="3" maxlength="50" autocomplete="name">
+          <span class="error-text">Ім'я має містити щонайменше 3 символи.</span>
         </div>
         <div class="form-field">
           <label for="email">Електронна пошта</label>
           <input type="email" id="email" name="email" placeholder="name@example.com" required pattern=".+@.+\..+" autocomplete="email">
+          <span class="error-text">Введіть коректну адресу, наприклад name@example.com.</span>
         </div>
         <div class="form-field">
           <label for="password">Пароль</label>
           <input type="password" id="password" name="password" placeholder="Мінімум 6 символів" required minlength="6" maxlength="64" autocomplete="new-password">
+          <span class="error-text">Пароль має містити щонайменше 6 символів.</span>
         </div>
         <div class="form-field">
           <label for="password2">Повторіть пароль</label>
           <input type="password" id="password2" name="password2" placeholder="Ще раз той самий пароль" required minlength="6" maxlength="64" autocomplete="new-password">
+          <span class="error-text">Повторіть пароль (мінімум 6 символів).</span>
         </div>
         <div class="form-field checkbox-field">
           <input type="checkbox" id="agree" name="agree" required>

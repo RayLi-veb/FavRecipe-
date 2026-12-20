@@ -6,6 +6,7 @@
   <title>Контакти — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
@@ -14,6 +15,8 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню">
+      <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
       <nav class="main-nav" aria-label="Головне меню">
         <ul>
           <li><a href="index.html">Головна</a></li>
@@ -44,10 +47,12 @@
           <div class="form-field">
             <label for="name">Ім'я</label>
             <input type="text" id="name" name="name" placeholder="Ваше ім'я" required minlength="3" maxlength="50" autocomplete="name">
+            <span class="error-text">Ім'я має містити щонайменше 3 символи.</span>
           </div>
           <div class="form-field">
             <label for="email">Електронна пошта</label>
             <input type="email" id="email" name="email" placeholder="name@example.com" required pattern=".+@.+\..+" autocomplete="email">
+            <span class="error-text">Введіть коректну адресу, наприклад name@example.com.</span>
           </div>
           <div class="form-field">
             <label for="topic">Тема звернення</label>
@@ -60,6 +65,7 @@
           <div class="form-field">
             <label for="message">Повідомлення</label>
             <textarea id="message" name="message" rows="5" placeholder="Напишіть, що вас цікавить…" required minlength="10" maxlength="500"></textarea>
+            <span class="error-text">Повідомлення має містити щонайменше 10 символів.</span>
           </div>
           <div class="form-actions">
             <button type="submit" class="btn">Надіслати</button>
