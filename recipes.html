@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="title.recipes">Каталог рецептів — FavRecipe</title>
+  <title>Каталог рецептів — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
@@ -15,91 +14,77 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню" data-i18n-aria="menu.toggle">
-      <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
-      <nav class="main-nav" aria-label="Головне меню" data-i18n-aria="menu.label">
+      <nav class="main-nav" aria-label="Головне меню">
         <ul>
-          <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
-          <li><a href="recipes.html" aria-current="page" data-i18n="nav.recipes">Рецепти</a></li>
-          <li><a href="favorites.html" data-i18n="nav.favorites">Обране</a></li>
-          <li><a href="about.html" data-i18n="nav.about">Про нас</a></li>
-          <li><a href="contacts.html" data-i18n="nav.contacts">Контакти</a></li>
-          <li><a href="register.html" data-i18n="nav.register">Реєстрація</a></li>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="recipes.html" aria-current="page">Рецепти</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="register.html">Реєстрація</a></li>
         </ul>
       </nav>
-      <div class="header-tools">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="true">UA</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-        <button type="button" id="theme-btn" class="btn btn-small btn-outline" data-i18n="theme.btn">Змінити тему</button>
-      </div>
     </div>
   </header>
 
   <main id="main">
-    <h1 data-i18n="cat.h1">Каталог рецептів</h1>
-    <p class="lead" data-i18n="cat.lead">Оберіть страву за назвою або категорією. Усі рецепти перевірені та описані покроково.</p>
+    <h1>Каталог рецептів</h1>
+    <p class="lead">Оберіть страву за назвою або категорією. Усі рецепти перевірені та описані покроково.</p>
     <form id="search-form" class="form search-form" action="recipes.html" method="get">
       <div class="form-field">
-        <label for="q" data-i18n="cat.q">Пошук за назвою</label>
-        <input type="search" id="q" name="q" placeholder="Наприклад, борщ" data-i18n-ph="cat.q.ph">
+        <label for="q">Пошук за назвою</label>
+        <input type="search" id="q" name="q" placeholder="Наприклад, борщ">
       </div>
       <div class="form-field">
-        <label for="category" data-i18n="cat.c">Категорія</label>
+        <label for="category">Категорія</label>
         <select id="category" name="category">
-          <option value="" data-i18n="cat.all">Усі категорії</option>
-          <option value="soups" data-i18n="cat.soups">Перші страви</option>
-          <option value="mains" data-i18n="cat.mains">Основні страви</option>
-          <option value="breakfast" data-i18n="cat.breakfast">Сніданки</option>
+          <option value="">Усі категорії</option>
+          <option value="soups">Перші страви</option>
+          <option value="mains">Основні страви</option>
+          <option value="breakfast">Сніданки</option>
         </select>
       </div>
-      <button type="submit" class="btn" data-i18n="cat.find">Знайти</button>
+      <button type="submit" class="btn">Знайти</button>
     </form>
     <section>
-      <h2 class="visually-hidden" data-i18n="cat.list">Усі рецепти</h2>
+      <h2 class="visually-hidden">Усі рецепти</h2>
       <div id="recipes-list" class="card-grid">
         <article class="card recipe-card" data-id="borshch" data-category="soups">
-          <img src="images/borshch.webp" alt="Тарілка червоного борщу зі сметаною та кропом" data-i18n-alt="recipe.borshch.alt" width="800" height="600" loading="lazy">
+          <img src="images/borshch.webp" alt="Тарілка червоного борщу зі сметаною та кропом" width="800" height="600" loading="lazy">
           <div class="card-body">
-            <h3><a href="recipe-borshch.html" data-i18n="recipe.borshch.title">Український борщ</a></h3>
-            <p class="meta" data-i18n="recipe.borshch.meta">Перші страви · 2 год · 6 порцій</p>
-            <p data-i18n="recipe.borshch.desc">Класичний червоний борщ на наваристому м'ясному бульйоні зі сметаною та кропом.</p>
-            <button type="button" class="btn btn-small fav-btn" data-id="borshch">♡ В обране</button>
+            <h3><a href="recipe-borshch.html">Український борщ</a></h3>
+            <p class="meta">Перші страви · 2 год · 6 порцій</p>
+            <p>Класичний червоний борщ на наваристому м'ясному бульйоні зі сметаною та кропом.</p>
           </div>
         </article>
         <article class="card recipe-card" data-id="plov" data-category="mains">
-          <img src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" data-i18n-alt="recipe.plov.alt" width="800" height="600" loading="lazy">
+          <img src="images/plov.webp" alt="Плов із м'ясом, морквою та головкою часнику" width="800" height="600" loading="lazy">
           <div class="card-body">
-            <h3><a href="recipe-plov.html" data-i18n="recipe.plov.title">Плов з м'ясом</a></h3>
-            <p class="meta" data-i18n="recipe.plov.meta">Основні страви · 2 год · 5 порцій</p>
-            <p data-i18n="recipe.plov.desc">Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
-            <button type="button" class="btn btn-small fav-btn" data-id="plov">♡ В обране</button>
+            <h3><a href="recipe-plov.html">Плов з м'ясом</a></h3>
+            <p class="meta">Основні страви · 2 год · 5 порцій</p>
+            <p>Розсипчастий плов із м'ясом, морквою та спеціями, приготований у казані.</p>
           </div>
         </article>
         <article class="card recipe-card" data-id="manna-kasha" data-category="breakfast">
-          <img src="images/manna-kasha.webp" alt="Манна каша з варенням, ягодами та шматочком масла" data-i18n-alt="recipe.manna-kasha.alt" width="800" height="600" loading="lazy">
+          <img src="images/manna-kasha.webp" alt="Манна каша з варенням, ягодами та шматочком масла" width="800" height="600" loading="lazy">
           <div class="card-body">
-            <h3><a href="recipe-manna-kasha.html" data-i18n="recipe.manna-kasha.title">Манна каша</a></h3>
-            <p class="meta" data-i18n="recipe.manna-kasha.meta">Сніданки · 15 хв · 2 порції</p>
-            <p data-i18n="recipe.manna-kasha.desc">Ніжна манна каша на молоці без грудочок — швидкий і смачний сніданок.</p>
-            <button type="button" class="btn btn-small fav-btn" data-id="manna-kasha">♡ В обране</button>
+            <h3><a href="recipe-manna-kasha.html">Манна каша</a></h3>
+            <p class="meta">Сніданки · 15 хв · 2 порції</p>
+            <p>Ніжна манна каша на молоці без грудочок — швидкий і смачний сніданок.</p>
           </div>
         </article>
       </div>
-      <p id="no-results" class="empty-note" hidden data-i18n="cat.none">За вашим запитом нічого не знайдено.</p>
     </section>
     <section>
-      <h2 data-i18n="tbl.cap">Порівняння рецептів</h2>
+      <h2>Порівняння рецептів</h2>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th scope="col" data-i18n="tbl.dish">Страва</th><th scope="col" data-i18n="tbl.cat">Категорія</th><th scope="col" data-i18n="tbl.time">Час</th><th scope="col" data-i18n="tbl.serv">Порції</th><th scope="col" data-i18n="tbl.kcal">ккал / 100 г</th></tr>
+            <tr><th scope="col">Страва</th><th scope="col">Категорія</th><th scope="col">Час</th><th scope="col">Порції</th><th scope="col">ккал / 100 г</th></tr>
           </thead>
           <tbody>
-          <tr><th scope="row" data-i18n="tbl.t.borshch">Український борщ</th><td data-i18n="cat.soups">Перші страви</td><td data-i18n="tbl.time.borshch">2 год</td><td data-i18n="tbl.serv.borshch">6</td><td>45</td></tr>
-          <tr><th scope="row" data-i18n="tbl.t.plov">Плов з м'ясом</th><td data-i18n="cat.mains">Основні страви</td><td data-i18n="tbl.time.plov">2 год</td><td data-i18n="tbl.serv.plov">5</td><td>200</td></tr>
-          <tr><th scope="row" data-i18n="tbl.t.manna-kasha">Манна каша</th><td data-i18n="cat.breakfast">Сніданки</td><td data-i18n="tbl.time.manna-kasha">15 хв</td><td data-i18n="tbl.serv.manna-kasha">2</td><td>98</td></tr>
+          <tr><th scope="row">Український борщ</th><td>Перші страви</td><td>2 год</td><td>6</td><td>45</td></tr>
+          <tr><th scope="row">Плов з м'ясом</th><td>Основні страви</td><td>2 год</td><td>5</td><td>200</td></tr>
+          <tr><th scope="row">Манна каша</th><td>Сніданки</td><td>15 хв</td><td>2</td><td>98</td></tr>
           </tbody>
         </table>
       </div>
@@ -108,13 +93,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p data-i18n="footer.copy">© FavRecipe. Навчальний проєкт, КА-43.</p>
-      <p><span data-i18n="footer.today">Сьогодні:</span> <span id="current-date"></span></p>
-      <p class="footer-hint" data-i18n="footer.hint">Підказка: клавіші ↑ та ↓ змінюють розмір шрифту.</p>
-      <p id="user-greeting" class="user-greeting"></p>
+      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
     </div>
   </footer>
-  <script src="./js/translations.js"></script>
-  <script src="./js/main.js"></script>
+
 </body>
 </html>

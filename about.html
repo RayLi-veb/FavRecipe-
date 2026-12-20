@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="title.about">Про нас — FavRecipe</title>
+  <title>Про нас — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
@@ -15,70 +14,53 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню" data-i18n-aria="menu.toggle">
-      <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
-      <nav class="main-nav" aria-label="Головне меню" data-i18n-aria="menu.label">
+      <nav class="main-nav" aria-label="Головне меню">
         <ul>
-          <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
-          <li><a href="recipes.html" data-i18n="nav.recipes">Рецепти</a></li>
-          <li><a href="favorites.html" data-i18n="nav.favorites">Обране</a></li>
-          <li><a href="about.html" aria-current="page" data-i18n="nav.about">Про нас</a></li>
-          <li><a href="contacts.html" data-i18n="nav.contacts">Контакти</a></li>
-          <li><a href="register.html" data-i18n="nav.register">Реєстрація</a></li>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="recipes.html">Рецепти</a></li>
+          <li><a href="about.html" aria-current="page">Про нас</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="register.html">Реєстрація</a></li>
         </ul>
       </nav>
-      <div class="header-tools">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="true">UA</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-        <button type="button" id="theme-btn" class="btn btn-small btn-outline" data-i18n="theme.btn">Змінити тему</button>
-      </div>
     </div>
   </header>
 
   <main id="main">
-    <h1 data-i18n="about.h1">Про FavRecipe</h1>
+    <h1>Про FavRecipe</h1>
     <section class="card">
-      <h2 data-i18n="about.mission.h">Наша місія</h2>
-      <p data-i18n="about.mission.p">Зробити приготування смачної домашньої їжі простим і приємним: зібрати в одному місці перевірені рецепти та дати змогу кожному зберегти свої улюблені.</p>
+      <h2>Наша місія</h2>
+      <p>Зробити приготування смачної домашньої їжі простим і приємним: зібрати в одному місці перевірені рецепти та дати змогу кожному зберегти свої улюблені.</p>
     </section>
     <section>
-      <h2 data-i18n="about.pr.h">Наші принципи</h2>
+      <h2>Наші принципи</h2>
       <ol>
-      <li data-i18n="about.p1">Прості рецепти без складних термінів.</li>
-      <li data-i18n="about.p2">Кожен рецепт перевіряється на практиці.</li>
-      <li data-i18n="about.p3">Сайт доступний усім: українською та англійською, зі світлою й темною темами.</li>
-      <li data-i18n="about.p4">Власні рецепти можна публікувати після реєстрації.</li>
+      <li>Прості рецепти без складних термінів.</li>
+      <li>Кожен рецепт перевіряється на практиці.</li>
+      <li>Сайт доступний усім: українською та англійською, зі світлою й темною темами.</li>
+      <li>Власні рецепти можна публікувати після реєстрації.</li>
       </ol>
     </section>
     <section>
-      <h2 data-i18n="about.team.h">Команда</h2>
+      <h2>Команда</h2>
       <ul>
-        <li data-i18n="about.team.1">Зелінська Тетяна Костянтинівна — дизайн і розробка (група КА-43)</li>
+        <li>Зелінська Тетяна Костянтинівна — дизайн і розробка (група КА-43)</li>
       </ul>
     </section>
     <section>
-      <h2 data-i18n="faq.h">Поширені запитання</h2>
-      <h3 data-i18n="faq1.q">Чи потрібна реєстрація?</h3>
-      <p data-i18n="faq1.a">Ні. Гість може переглядати рецепти та додавати їх в обране. Реєстрація знадобиться, щоб публікувати власні рецепти.</p>
-      <button type="button" class="btn btn-outline toggle-btn" data-target="faq-more" aria-expanded="false" aria-controls="faq-more">Показати більше</button>
-      <div id="faq-more" class="more-content" hidden>
-        <h3 data-i18n="faq2.q">Чи безкоштовний FavRecipe?</h3>
-        <p data-i18n="faq2.a">Так, усі рецепти та функції сайту безкоштовні.</p>
-      </div>
+      <h2>Поширені запитання</h2>
+      <h3>Чи потрібна реєстрація?</h3>
+      <p>Ні. Гість може переглядати рецепти та додавати їх в обране. Реєстрація знадобиться, щоб публікувати власні рецепти.</p>
+      <h3>Чи безкоштовний FavRecipe?</h3>
+      <p>Так, усі рецепти та функції сайту безкоштовні.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p data-i18n="footer.copy">© FavRecipe. Навчальний проєкт, КА-43.</p>
-      <p><span data-i18n="footer.today">Сьогодні:</span> <span id="current-date"></span></p>
-      <p class="footer-hint" data-i18n="footer.hint">Підказка: клавіші ↑ та ↓ змінюють розмір шрифту.</p>
-      <p id="user-greeting" class="user-greeting"></p>
+      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
     </div>
   </footer>
-  <script src="./js/translations.js"></script>
-  <script src="./js/main.js"></script>
+
 </body>
 </html>
