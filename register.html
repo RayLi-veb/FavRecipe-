@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Реєстрація — FavRecipe</title>
+  <title data-i18n="title.register">Реєстрація — FavRecipe</title>
   <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -15,61 +15,75 @@
         <img src="images/logo.svg" alt="" width="48" height="40">
         <span class="logo-text">FavRecipe</span>
       </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню" data-i18n-aria="menu.toggle">
       <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
-      <nav class="main-nav" aria-label="Головне меню">
+      <nav class="main-nav" aria-label="Головне меню" data-i18n-aria="menu.label">
         <ul>
-          <li><a href="index.html">Головна</a></li>
-          <li><a href="recipes.html">Рецепти</a></li>
-          <li><a href="about.html">Про нас</a></li>
-          <li><a href="contacts.html">Контакти</a></li>
-          <li><a href="register.html" aria-current="page">Реєстрація</a></li>
+          <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
+          <li><a href="recipes.html" data-i18n="nav.recipes">Рецепти</a></li>
+          <li><a href="favorites.html" data-i18n="nav.favorites">Обране</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="contacts.html" data-i18n="nav.contacts">Контакти</a></li>
+          <li><a href="register.html" aria-current="page" data-i18n="nav.register">Реєстрація</a></li>
         </ul>
       </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" id="theme-btn" class="btn btn-small btn-outline" data-i18n="theme.btn">Змінити тему</button>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <h1>Реєстрація</h1>
-    <p class="lead">Зареєстровані користувачі можуть додавати власні рецепти. Гості можуть переглядати рецепти й додавати їх в обране без реєстрації.</p>
+    <h1 data-i18n="reg.h1">Реєстрація</h1>
+    <p class="lead" data-i18n="reg.lead">Зареєстровані користувачі можуть додавати власні рецепти. Гості можуть переглядати рецепти й додавати їх в обране без реєстрації.</p>
     <div class="narrow">
-      <form id="register-form" class="form js-form" action="register.html" method="post">
+      <form id="register-form" class="form js-form" action="register.html" method="post" novalidate>
         <div class="form-field">
-          <label for="name">Ім'я</label>
-          <input type="text" id="name" name="name" placeholder="Як до вас звертатися" required minlength="3" maxlength="50" autocomplete="name">
-          <span class="error-text">Ім'я має містити щонайменше 3 символи.</span>
+          <label for="name" data-i18n="f.name">Ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Як до вас звертатися" data-i18n-ph="r.name.ph" required minlength="3" maxlength="50" autocomplete="name" data-rule="name">
+          <span class="error-text" id="name-error" aria-live="polite"></span>
         </div>
         <div class="form-field">
-          <label for="email">Електронна пошта</label>
-          <input type="email" id="email" name="email" placeholder="name@example.com" required pattern=".+@.+\..+" autocomplete="email">
-          <span class="error-text">Введіть коректну адресу, наприклад name@example.com.</span>
+          <label for="email" data-i18n="f.email">Електронна пошта</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" data-i18n-ph="f.email.ph" required pattern=".+@.+\..+" autocomplete="email" data-rule="email">
+          <span class="error-text" id="email-error" aria-live="polite"></span>
         </div>
         <div class="form-field">
-          <label for="password">Пароль</label>
-          <input type="password" id="password" name="password" placeholder="Мінімум 6 символів" required minlength="6" maxlength="64" autocomplete="new-password">
-          <span class="error-text">Пароль має містити щонайменше 6 символів.</span>
+          <label for="password" data-i18n="r.pw">Пароль</label>
+          <input type="password" id="password" name="password" placeholder="Мінімум 6 символів" data-i18n-ph="r.pw.ph" required minlength="6" maxlength="64" autocomplete="new-password" data-rule="password">
+          <span class="error-text" id="password-error" aria-live="polite"></span>
         </div>
         <div class="form-field">
-          <label for="password2">Повторіть пароль</label>
-          <input type="password" id="password2" name="password2" placeholder="Ще раз той самий пароль" required minlength="6" maxlength="64" autocomplete="new-password">
-          <span class="error-text">Повторіть пароль (мінімум 6 символів).</span>
+          <label for="password2" data-i18n="r.pw2">Повторіть пароль</label>
+          <input type="password" id="password2" name="password2" placeholder="Ще раз той самий пароль" data-i18n-ph="r.pw2.ph" required minlength="6" maxlength="64" autocomplete="new-password" data-rule="password2">
+          <span class="error-text" id="password2-error" aria-live="polite"></span>
         </div>
         <div class="form-field checkbox-field">
-          <input type="checkbox" id="agree" name="agree" required>
-          <label for="agree">Я погоджуюсь із правилами сайту</label>
+          <input type="checkbox" id="agree" name="agree" required data-rule="agree">
+          <label for="agree" data-i18n="r.agree">Я погоджуюсь із правилами сайту</label>
+          <span class="error-text" id="agree-error" aria-live="polite"></span>
         </div>
         <div class="form-actions">
-          <button type="submit" class="btn">Зареєструватися</button>
+          <button type="submit" class="btn" data-i18n="reg.submit">Зареєструватися</button>
         </div>
       </form>
+      <div id="form-result" class="form-result" role="status" aria-live="polite"></div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p data-i18n="footer.copy">© FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p><span data-i18n="footer.today">Сьогодні:</span> <span id="current-date"></span></p>
+      <p class="footer-hint" data-i18n="footer.hint">Підказка: клавіші ↑ та ↓ змінюють розмір шрифту.</p>
+      <p id="user-greeting" class="user-greeting"></p>
     </div>
   </footer>
-
+  <script src="./js/translations.js"></script>
+  <script src="./js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.favorites">Обране — FavRecipe</title>
+  <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="40">
+        <span class="logo-text">FavRecipe</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню" data-i18n-aria="menu.toggle">
+      <label for="nav-toggle" class="burger"><span></span><span></span><span></span></label>
+      <nav class="main-nav" aria-label="Головне меню" data-i18n-aria="menu.label">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
+          <li><a href="recipes.html" data-i18n="nav.recipes">Рецепти</a></li>
+          <li><a href="favorites.html" aria-current="page" data-i18n="nav.favorites">Обране</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="contacts.html" data-i18n="nav.contacts">Контакти</a></li>
+          <li><a href="register.html" data-i18n="nav.register">Реєстрація</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" id="theme-btn" class="btn btn-small btn-outline" data-i18n="theme.btn">Змінити тему</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1 data-i18n="fav.h1">Обране</h1>
+    <p class="lead" data-i18n="fav.lead">Тут зібрані рецепти, які ви додали в обране. Список зберігається у вашому браузері (localStorage), тому реєстрація не потрібна.</p>
+    <div id="favorites-list" class="card-grid"></div>
+    <div id="favorites-empty" class="empty-note">
+      <p data-i18n="fav.empty">Поки що тут порожньо.</p>
+      <p><a class="btn" href="recipes.html" data-i18n="fav.tocat">Перейти до каталогу рецептів</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© FavRecipe. Навчальний проєкт, КА-43.</p>
+      <p><span data-i18n="footer.today">Сьогодні:</span> <span id="current-date"></span></p>
+      <p class="footer-hint" data-i18n="footer.hint">Підказка: клавіші ↑ та ↓ змінюють розмір шрифту.</p>
+      <p id="user-greeting" class="user-greeting"></p>
+    </div>
+  </footer>
+  <script src="./js/translations.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
