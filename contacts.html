@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — FavRecipe</title>
+  <meta name="description" content="FavRecipe — улюблені рецепти української та домашньої кухні.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="48" height="40">
+        <span class="logo-text">FavRecipe</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="recipes.html">Рецепти</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакти</a></li>
+          <li><a href="register.html">Реєстрація</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1>Контакти</h1>
+    <p class="lead">Маєте запитання, пропозицію рецепта чи знайшли помилку? Напишіть нам — ми відповімо якнайшвидше.</p>
+    <div class="two-col">
+      <section class="card">
+        <h2>Як зв'язатися</h2>
+        <ul class="plain-list">
+          <li>Адреса: м. Київ, Україна</li>
+          <li><span>Пошта: </span><a href="mailto:hello@favrecipe.example">hello@favrecipe.example</a></li>
+          <li>Відповідаємо щодня з 9:00 до 21:00 (за київським часом).</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Форма зворотного зв'язку</h2>
+        <form id="contact-form" class="form js-form" action="contacts.html" method="get">
+          <div class="form-field">
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="name" placeholder="Ваше ім'я" required minlength="3" maxlength="50" autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="email">Електронна пошта</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required pattern=".+@.+\..+" autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="topic">Тема звернення</label>
+            <select id="topic" name="topic">
+              <option value="question">Питання</option>
+              <option value="recipe">Пропозиція рецепта</option>
+              <option value="bug">Помилка на сайті</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Повідомлення</label>
+            <textarea id="message" name="message" rows="5" placeholder="Напишіть, що вас цікавить…" required minlength="10" maxlength="500"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn">Надіслати</button>
+            <button type="reset" class="btn btn-outline">Очистити</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 FavRecipe. Навчальний проєкт, КА-43.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
